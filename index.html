@@ -19,7 +19,8 @@
         <div class="card">
             <h2>Compresión JavaScript</h2>
             <p>Los archivos JavaScript se concatenan y minimizan automáticamente.</p>
-            <p>Abre la consola del navegador para ver los mensajes.</p>
+            <p><strong>Resultado de funciones:</strong></p>
+            <div id="resultados"></div>
         </div>
         
         <div class="card">
@@ -34,5 +35,23 @@
     </div>
 
     <script src="dist/bundle.min.js"></script>
+    <script>
+        // Demostrar las funciones compiladas
+        const resultadosDiv = document.getElementById('resultados');
+        
+        // Llamar a las funciones y mostrar resultados
+        saludar('Marcos');
+        const suma = calcularSuma(5, 3);
+        const multiplicacion = calcularMultiplicacion(4, 7);
+        
+        resultadosDiv.innerHTML = `
+            <p>✓ Saludo enviado a la consola</p>
+            <p>✓ Suma de 5 + 3 = ${suma}</p>
+            <p>✓ Multiplicación de 4 × 7 = ${multiplicacion}</p>
+            <p style="font-size: 0.9em; color: #666; margin-top: 10px;">
+                (Verifica también la consola del navegador para ver más detalles)
+            </p>
+        `;
+    </script>
 </body>
 </html>
