@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Archivos de compilación
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de dependencias
+package-lock.json

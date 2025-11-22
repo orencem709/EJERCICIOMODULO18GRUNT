@@ -1,0 +1,55 @@
+// Variables LESS
+@primary-color: #3498db;
+@secondary-color: #2ecc71;
+@font-stack: Arial, sans-serif;
+@border-radius: 5px;
+
+// Mixins
+.border-radius(@radius) {
+    border-radius: @radius;
+    -webkit-border-radius: @radius;
+    -moz-border-radius: @radius;
+}
+
+// Estilos
+body {
+    font-family: @font-stack;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.button {
+    background-color: @primary-color;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    .border-radius(@border-radius);
+    cursor: pointer;
+    
+    &:hover {
+        background-color: darken(@primary-color, 10%);
+    }
+    
+    &.secondary {
+        background-color: @secondary-color;
+        
+        &:hover {
+            background-color: darken(@secondary-color, 10%);
+        }
+    }
+}
+
+.card {
+    background: white;
+    .border-radius(@border-radius);
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
